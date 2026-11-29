@@ -1,0 +1,72 @@
+{
+  "title": "黎曼猜想概率一天从 42% 到 63%",
+  "headline": "AI 年内解出黎曼猜想，市场概率一天从 42% 升到 63%",
+  "hero": {
+    "value": "42% → 63%",
+    "label": "AI 2026 年解出黎曼猜想，一天上升 21 个点"
+  },
+  "headlineQuestion": "Will AI solve the Riemann Hypothesis in 2026?",
+  "headlineTitle": "AI 2026 年解出黎曼猜想",
+  "skip": [],
+  "labels": {
+    "Will AI solve the Riemann Hypothesis in 2026?": "AI 2026 年解出黎曼猜想",
+    "Will Luka Mesec win the 2026 Ljubljana mayoral election?": "Luka Mesec 当选卢布尔雅那市长",
+    "Will PSOE win 114-119 seats in the 2026 Spanish general election?": "PSOE 拿 114 到 119 席",
+    "Will Trump meet with Elon Musk by November 30, 2026?": "特朗普 11/30 前见 Elon Musk",
+    "Will AI solve 1 more Millennium Prize Problem in 2026?": "AI 年内再解出 1 道千禧年难题",
+    "Will the Riemann Hypothesis be the next Millennium Prize Problem solved by AI?": "黎曼猜想成 AI 解出的下一道难题",
+    "Will Zoran Janković win the 2026 Ljubljana mayoral election?": "Zoran Janković 当选卢布尔雅那市长",
+    "Will Vox win fewer than 56 seats in the 2026 Spanish general election?": "Vox 少于 56 席",
+    "Will voter turnout be 70% or higher in the 2026 Spanish general election?": "西班牙大选投票率 70% 以上",
+    "Will USD be at least 3.0M Iranian rials on November 30?": "11/30 一美元至少换 300 万伊朗里亚尔",
+    "Will ERC win the most seats in Lleida in the 2026 Spanish general election?": "ERC 赢下莱里达最多席位",
+    "Will PSOE win the most seats in the 2026 Spanish general election?": "PSOE 赢得最多席位",
+    "B300 average rental price in January 2027?": "B300 租价 2027 年 1 月",
+    "B200 average rental price in December 2026?": "B200 租价 2026 年 12 月",
+    "H100 average rental price in December 2026?": "H100 租价 2026 年 12 月",
+    "Which math problems will AI solve in 2026?": "2026 年 AI 会解出哪些数学难题",
+    "Which Millennium Prize Problem will AI solve next?": "AI 下一个解出哪道千禧年难题",
+    "Next General Secretary of the Chinese Communist Party?": "中共下任总书记是谁",
+    "How many more Millennium Prize Problems will AI solve in 2026?": "2026 年 AI 还会解出几道千禧年难题",
+    "Will the DPP win the Taipei and New Taipei mayoral elections?": "民进党赢下台北和新北",
+    "Will Hsu Hsin-ying win the next Hsinchu County Magistrate election?": "Hsu Hsin-ying 当选新竹县长",
+    "Will Wu Hsiu-hua win the next Taitung County Magistrate election?": "Wu Hsiu-hua 当选台东县长"
+  },
+  "outcomes": {
+    "Above $10.00": "高于 10 美元",
+    "Above $10.50": "高于 10.5 美元",
+    "Above $11.00": "高于 11 美元",
+    "Above $11.50": "高于 11.5 美元",
+    "Above $8.80": "高于 8.8 美元",
+    "Above $9.00": "高于 9 美元",
+    "Above $9.20": "高于 9.2 美元",
+    "Above $9.40": "高于 9.4 美元",
+    "Above $2.90": "高于 2.9 美元",
+    "Above $3.00": "高于 3 美元",
+    "Above $3.10": "高于 3.1 美元",
+    "Above $3.20": "高于 3.2 美元",
+    "P versus NP": "P 对 NP"
+  },
+  "picked": [
+    {
+      "question": "Will AI solve the Riemann Hypothesis in 2026?",
+      "yes": 0.63
+    },
+    {
+      "question": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+      "yes": 1.0
+    },
+    {
+      "question": "Will PSOE win 114-119 seats in the 2026 Spanish general election?",
+      "yes": 0.98
+    },
+    {
+      "question": "Will Trump meet with Elon Musk by November 30, 2026?",
+      "yes": 0.92
+    },
+    {
+      "question": "Will AI solve 1 more Millennium Prize Problem in 2026?",
+      "yes": 0.58
+    }
+  ]
+}
