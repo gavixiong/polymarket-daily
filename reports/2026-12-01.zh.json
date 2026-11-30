@@ -1,0 +1,75 @@
+{
+  "title": "AI 概念股降评级概率一天升 18 点",
+  "headline": "Applied Digital 2028 年前被降信用评级的概率，一天从 40% 升到 58%",
+  "hero": {
+    "value": "40% → 58%",
+    "label": "Applied Digital 2028 年前被降信用评级"
+  },
+  "headlineQuestion": "Will Applied Digital (APLD) get a credit rating downgrade before 2028?",
+  "headlineTitle": "Applied Digital 2028 年前被降信用评级",
+  "skip": [],
+  "labels": {
+    "Will there be fewer than 3 ChatGPT outages in November 2026?": "ChatGPT 11 月故障少于 3 次",
+    "Will USD be between 2.9M and 3.0M Iranian rials on November 30?": "11/30 一美元换 290 万到 300 万里亚尔",
+    "Will Microsoft be the third-largest company in the world by market cap on November 30, 2026?": "微软 11/30 市值全球第三",
+    "Will Anthropic’s valuation be between $1.25T and $1.50T at the end of November 2026?": "Anthropic 11 月底估值 1.25 到 1.5 万亿",
+    "Will Ethereum dip to $1,600 in November?": "以太坊 11 月跌到 1600 美元",
+    "Will Canada's GDP growth rate MoM in September 2026 be between -0.2% and -0.1%?": "加拿大 9 月 GDP 环比 -0.2% 到 -0.1%",
+    "Extended FDV above $150M one day after launch?": "Extended 上线次日估值超 1.5 亿美元",
+    "Will Bitcoin dip to $57,500 in November?": "比特币 11 月跌到 5.75 万美元",
+    "B300 average rental price in January 2027?": "B300 租价 2027 年 1 月",
+    "B200 average rental price in December 2026?": "B200 租价 2026 年 12 月",
+    "B300 average rental price in December 2026?": "B300 租价 2026 年 12 月",
+    "Which math problems will AI labs announce solving in 2026?": "2026 年 AI 会宣布解出哪些数学难题",
+    "Next Millennium Prize Problem an AI lab announces solved?": "AI 下一个宣布解出的千禧年难题",
+    "Next General Secretary of the Chinese Communist Party?": "中共下任总书记是谁",
+    "Will the RSA-2048 challenge number be factored by...?": "RSA-2048 挑战数何时被分解",
+    "Will Ulf Kristersson be the next Prime Minister of Sweden?": "Ulf Kristersson 当瑞典下任首相",
+    "Will Trump meet with Elon Musk by November 30, 2026?": "特朗普 11/30 前见 Elon Musk",
+    "Will Bitcoin dip to $58,000 November 30-December 6?": "比特币 11/30 到 12/6 跌到 5.8 万美元",
+    "Will Moonshot be the third-best Chinese AI company at the end of November 2026?": "Moonshot 11 月底中国 AI 公司第三",
+    "Will Anthropic have the best Code Arena | WebDev AI at the end of November 2026?": "Anthropic 11 月底 WebDev 榜第一",
+    "Will NVIDIA (NVDA) close above $140 end of November?": "英伟达 11 月底收盘高于 140 美元",
+    "Will OpenAI be the third-best AI Agent Lab at the end of November 2026?": "OpenAI 11 月底 AI 智能体第三",
+    "Will Anthropic have the best AI Agent at the end of November 2026?": "Anthropic 11 月底最佳 AI 智能体",
+    "Will Applied Digital (APLD) get a credit rating downgrade before 2028?": "Applied Digital 2028 年前被降评级"
+  },
+  "outcomes": {
+    "Above $10.00": "高于 10 美元",
+    "Above $10.50": "高于 10.5 美元",
+    "Above $11.00": "高于 11 美元",
+    "Above $11.50": "高于 11.5 美元",
+    "Above $8.80": "高于 8.8 美元",
+    "Above $9.00": "高于 9 美元",
+    "Above $9.20": "高于 9.2 美元",
+    "Above $9.40": "高于 9.4 美元",
+    "Birch and Swinnerton-Dyer": "BSD 猜想",
+    "P versus NP": "P 与 NP 问题"
+  },
+  "picked": [
+    {
+      "question": "Will Applied Digital (APLD) get a credit rating downgrade before 2028?",
+      "yes": 0.58
+    },
+    {
+      "question": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
+      "yes": 0.5
+    },
+    {
+      "question": "Next Israeli government formed by December 6, 2026?",
+      "yes": 0.17
+    },
+    {
+      "question": "Will Trump meet with Elon Musk by November 30, 2026?",
+      "yes": 1.0
+    },
+    {
+      "question": "Will there be fewer than 3 ChatGPT outages in November 2026?",
+      "yes": 0.01
+    },
+    {
+      "question": "Will Oxford's 2026 Word of the Year contain \"slop\"?",
+      "yes": 0.99
+    }
+  ]
+}
