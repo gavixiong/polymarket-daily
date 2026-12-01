@@ -1,0 +1,78 @@
+{
+  "title": "GPU 期货上线概率一天升到 54%",
+  "headline": "美国交易所 2027 年 3 月底前上线 GPU 算力期货的概率，一天从 48% 升到 54%",
+  "hero": {
+    "value": "48% → 54%",
+    "label": "GPU 算力期货 2027 年 3 月底前在美国上线"
+  },
+  "headlineQuestion": "Will a GPU compute futures contract trade on a US exchange by March 31, 2027?",
+  "headlineTitle": "GPU 算力期货 2027 年 3 月底前上线",
+  "skip": [],
+  "labels": {
+    "Will a GPU compute futures contract trade on a US exchange by March 31, 2027?": "GPU 算力期货 3 月底前上线",
+    "GPU compute futures trading in the US by...?": "美国 GPU 算力期货何时上线",
+    "Will the average Ornn B200 rental price in December 2026 be above $9.20?": "B200 租价 12 月高于 9.2 美元",
+    "B200 average rental price in December 2026?": "B200 租价 2026 年 12 月",
+    "AI lab announces Riemann Hypothesis solution in 2026?": "AI 年内宣布解出黎曼猜想",
+    "Which math problems will AI labs announce solving in 2026?": "2026 年 AI 会宣布解出哪些数学难题",
+    "Will the next Israeli government hold fewer than 58 seats?": "以色列下届政府席位少于 58 席",
+    "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?": "Taylor Swift 年内发行同名重录专辑",
+    "Kim Jong Un visits China by...?": "Kim Jong Un 何时访问中国",
+    "Will JOLTS Job Openings be between 7.7M and 7.8M in October?": "美国 10 月职位空缺 770 到 780 万",
+    "Will there be fewer than 3 ChatGPT outages in November 2026?": "ChatGPT 11 月故障少于 3 次",
+    "U.S. anti-cartel operation outside of the U.S. by November 30?": "美国 11/30 前海外打击毒贩行动",
+    "Will Rocket Companies (RKT) be added to the S&P 500 by December 31, 2026?": "Rocket 年底前纳入标普 500",
+    "Will OpenAI’s valuation be between $1.10T and $1.20T at the end of November 2026?": "OpenAI 11 月底估值 1.1 到 1.2 万亿",
+    "Will Seattle have between 5 and 5.75 inches of precipitation in November?": "西雅图 11 月降水 5 到 5.75 英寸",
+    "Will the Democrats sweep the House and Senate and US gas hit $3.50 by the end of 2026?": "民主党横扫国会且油价到 3.5 美元",
+    "H200 average rental price in December 2026?": "H200 租价 2026 年 12 月",
+    "H100 average rental price in March 2027?": "H100 租价 2027 年 3 月",
+    "Next Millennium Prize Problem an AI lab announces solved?": "AI 下一个宣布解出的千禧年难题",
+    "US-Iran effective ceasefire continues through...?": "美伊停火能撑到何时",
+    "Next General Secretary of the Chinese Communist Party?": "中共下任总书记是谁",
+    "FAA outage attributed to a foreign actor?": "美国航管停摆归因境外势力",
+    "FAA outage attributed to AI?": "美国航管停摆归因 AI",
+    "Another NVIDIA board member announced resignation or removal by November 30, 2026?": "英伟达又一名董事 11/30 前离任",
+    "Will Jensen Huang be arrested by November 30, 2026?": "Jensen Huang 11/30 前被捕",
+    "Will Greens win the third-most seats in the next Victorian state election?": "绿党夺维多利亚州议席第三",
+    "Next Gemini Flash Model (3.9+) released by November 30, 2026?": "Gemini Flash 新版 11/30 前发布",
+    "Will there be no next Meta Muse Spark model release by November 30, 2026?": "Muse Spark 新版 11/30 前不发布",
+    "US announces end of Iranian blockade by November 30, 2026?": "美国 11/30 前宣布结束封锁伊朗"
+  },
+  "outcomes": {
+    "Above $8.60": "高于 8.6 美元",
+    "Above $8.80": "高于 8.8 美元",
+    "Above $9.00": "高于 9 美元",
+    "Above $9.20": "高于 9.2 美元",
+    "Above $6.25": "高于 6.25 美元",
+    "Above $6.50": "高于 6.5 美元",
+    "Above $6.75": "高于 6.75 美元",
+    "Above $7.00": "高于 7 美元",
+    "Above $2.60": "高于 2.6 美元",
+    "Above $2.80": "高于 2.8 美元",
+    "Above $3.00": "高于 3 美元",
+    "Above $3.20": "高于 3.2 美元"
+  },
+  "picked": [
+    {
+      "question": "Will a GPU compute futures contract trade on a US exchange by March 31, 2027?",
+      "yes": 0.54
+    },
+    {
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+      "yes": 0.48
+    },
+    {
+      "question": "AI lab announces Riemann Hypothesis solution in 2026?",
+      "yes": 0.44
+    },
+    {
+      "question": "Will the next Israeli government hold fewer than 58 seats?",
+      "yes": 0.8
+    },
+    {
+      "question": "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?",
+      "yes": 0.06
+    }
+  ]
+}
