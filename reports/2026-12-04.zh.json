@@ -1,0 +1,72 @@
+{
+  "title": "以色列组阁概率一天从 44% 到 72%",
+  "headline": "以色列新政府 12/15 前组成的概率，一天从 44% 升到 72%，成交 13.8 万美元",
+  "hero": {
+    "value": "44% → 72%",
+    "label": "以色列新政府 12/15 前组成"
+  },
+  "headlineQuestion": "Next Israeli government formed by December 15, 2026?",
+  "headlineTitle": "以色列新政府 12/15 前组成",
+  "skip": [],
+  "labels": {
+    "Next Israeli government formed by December 15, 2026?": "以色列新政府 12/15 前组成",
+    "Netanyahu out by December 13, 2026?": "Netanyahu 12/13 前下台",
+    "Will Bitcoin dip to $50,000 in December?": "比特币 12 月跌到 5 万美元",
+    "Will BNB dip to $500 by December 31, 2026?": "BNB 年底前跌到 500 美元",
+    "Tesla and SpaceX merger officially announced by December 31?": "Tesla 与 SpaceX 年底前宣布合并",
+    "Cloudflare CEO's encryption warning: what was found?": "Cloudflare CEO 加密警告发现了什么",
+    "Will \"Dune: Part Three\" score at least 88 on the Rotten Tomatoes Tomatometer?": "《Dune 3》烂番茄达 88 分",
+    "Will a Senate committee vote to subpoena Howard Lutnick before 2028?": "参议院委员会 2028 年前传唤 Lutnick",
+    "Will Russia capture Rai-Oleksandrivka by December 31?": "俄军 12/31 前攻占 Rai-Oleksandrivka",
+    "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?": "Anthropic 估值年底前达 1.6 万亿美元",
+    "Will less than 5 SpaceX Starship launches successfully reach Space in 2026?": "2026 年星舰成功入太空不足 5 次",
+    "Will the Bank of Israel make no change to the Bank of Israel Interest Rate at the February meeting?": "以色列央行 2 月会议不动利率",
+    "Which math problems will AI labs announce solving in 2026?": "2026 年 AI 会宣布解出哪些数学难题",
+    "Next General Secretary of the Chinese Communist Party?": "下一任中共总书记",
+    "Jensen Huang out as NVIDIA CEO again by...?": "Jensen Huang 何时再度离任 NVIDIA CEO",
+    "B200 average rental price in December 2026?": "B200 租价 2026 年 12 月",
+    "H200 average rental price in December 2026?": "H200 租价 2026 年 12 月",
+    "US-Iran effective ceasefire continues through...?": "美伊停火维持到何时",
+    "Will the RSA-2048 challenge number be factored by...?": "RSA-2048 何时被破解",
+    "Will Brazil's Q3 2026 GDP growth rate (QoQ) be between -0.3% and -0.1%?": "巴西三季度 GDP 环比 -0.3% 到 -0.1%"
+  },
+  "outcomes": {
+    "Above $8.60": "高于 8.60 美元",
+    "Above $8.80": "高于 8.80 美元",
+    "Above $9.00": "高于 9.00 美元",
+    "Above $9.20": "高于 9.20 美元",
+    "Above $6.00": "高于 6.00 美元",
+    "Above $6.25": "高于 6.25 美元",
+    "Above $6.50": "高于 6.50 美元",
+    "Above $6.75": "高于 6.75 美元",
+    "Elliptic-curve weakness": "椭圆曲线弱点",
+    "Implementation flaw": "实现缺陷",
+    "RSA weakness": "RSA 弱点"
+  },
+  "picked": [
+    {
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "yes": 0.72
+    },
+    {
+      "question": "Netanyahu out by December 13, 2026?",
+      "yes": 0.59
+    },
+    {
+      "question": "Cloudflare CEO's encryption warning: what was found?",
+      "yes": 0.52
+    },
+    {
+      "question": "Will Bitcoin dip to $50,000 in December?",
+      "yes": 0.66
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "yes": 0.64
+    },
+    {
+      "question": "Will \"Dune: Part Three\" score at least 88 on the Rotten Tomatoes Tomatometer?",
+      "yes": 0.15
+    }
+  ]
+}
