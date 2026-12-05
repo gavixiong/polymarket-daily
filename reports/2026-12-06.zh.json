@@ -1,0 +1,74 @@
+{
+  "title": "H100 租价退烧，56% 到 48%",
+  "headline": "NVIDIA H100 的 1 月平均租价高于 2.9 美元，概率一天从 56% 降到 48%",
+  "hero": {
+    "value": "56% → 48%",
+    "label": "H100 1 月均价高于 2.9 美元"
+  },
+  "headlineQuestion": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+  "headlineTitle": "H100 1 月租价高于 2.9 美元",
+  "skip": [],
+  "labels": {
+    "Will Satoshi move any Bitcoin in 2026?": "中本聪 2026 年会动比特币吗",
+    "Nothing Ever Happens: Satoshi Nakamoto": "中本聪现身（无事发生）",
+    "Will Ethereum reach $1,600 in December?": "以太坊 12 月涨到 1600 美元",
+    "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?": "OpenRouter 12 月处理 1075T 词元",
+    "US x Iran Effective Ceasefire by November 30?": "美伊 11/30 前有效停火",
+    "Will there be at least 9000 measles cases in the U.S. in 2026?": "美国 2026 年麻疹至少 9000 例",
+    "Will Germany GDP growth in Q4 2026 be at least 1.9%?": "德国四季度 GDP 增长至少 1.9%",
+    "Will world GDP growth be 3.1% in 2026?": "2026 年全球 GDP 增长 3.1%",
+    "Next Israeli government formed by...?": "以色列新政府何时组成",
+    "Which math problems will AI labs announce solving in 2026?": "2026 年 AI 会解出哪些数学难题",
+    "H200 average rental price in January 2027?": "H200 2027 年 1 月租价",
+    "H100 average rental price in January 2027?": "H100 2027 年 1 月租价",
+    "H200 average rental price in December 2026?": "H200 2026 年 12 月租价",
+    "B200 average rental price in January 2027?": "B200 2027 年 1 月租价",
+    "Will the RSA-2048 challenge number be factored by...?": "RSA-2048 何时被破解",
+    "US-Iran effective ceasefire continues through...?": "美伊停火维持到何时",
+    "Will there be at least 6500 measles cases in the U.S. in 2026?": "美国 2026 年麻疹至少 6500 例",
+    "Will the average Ornn H100 rental price in January 2027 be above $2.90?": "H100 1 月租价高于 2.9 美元"
+  },
+  "outcomes": {
+    "Above $5.00": "高于 5.00 美元",
+    "Above $5.50": "高于 5.50 美元",
+    "Above $6.00": "高于 6.00 美元",
+    "Above $6.50": "高于 6.50 美元",
+    "Above $2.70": "高于 2.70 美元",
+    "Above $2.80": "高于 2.80 美元",
+    "Above $2.90": "高于 2.90 美元",
+    "Above $3.00": "高于 3.00 美元",
+    "Above $5.75": "高于 5.75 美元",
+    "Above $6.25": "高于 6.25 美元",
+    "Above $8.00": "高于 8.00 美元",
+    "Above $8.50": "高于 8.50 美元",
+    "Above $9.00": "高于 9.00 美元",
+    "Above $9.50": "高于 9.50 美元",
+    "Birch and Swinnerton-Dyer": "BSD 猜想"
+  },
+  "picked": [
+    {
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
+      "yes": 0.48
+    },
+    {
+      "question": "US x Iran Effective Ceasefire by November 30?",
+      "yes": 0.45
+    },
+    {
+      "question": "Next Israeli government formed by December 15, 2026?",
+      "yes": 0.85
+    },
+    {
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "yes": 0.48
+    },
+    {
+      "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+      "yes": 0.46
+    },
+    {
+      "question": "Will \"Behemoth!\" Opening Weekend Box Office be between 2m and 3m?",
+      "yes": 0.92
+    }
+  ]
+}
