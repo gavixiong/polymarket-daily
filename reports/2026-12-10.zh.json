@@ -1,0 +1,72 @@
+{
+  "title": "Flávio 谷歌夺冠，前一天仅 18%",
+  "headline": "谷歌年度搜索榜第一人是 Flávio Bolsonaro，市场前一天只给 18%，结果成真",
+  "hero": {
+    "value": "18% → 100%",
+    "label": "Flávio Bolsonaro 成谷歌年度搜索第一，成交 15.4 万美元"
+  },
+  "headlineQuestion": "Will Flávio Bolsonaro be the #1 searched person on Google this year?",
+  "headlineTitle": "Flávio Bolsonaro 谷歌年度搜索第一",
+  "skip": [],
+  "labels": {
+    "Will Flávio Bolsonaro be the #1 searched person on Google this year?": "Flávio 谷歌年度搜索第一",
+    "Will Gadi Eisenkot be the next Israeli Minister of Interior?": "Eisenkot 任以色列内政部长",
+    "Will Predict.fun launch a token by December 15, 2026?": "Predict.fun 12/15 前发币",
+    "Will Nancy Guthrie be the #1 searched person on Google in the US this year?": "Nancy Guthrie 美国谷歌搜索第一",
+    "Will Erling Braut Haaland be the #1 searched athlete on Google this year?": "Haaland 谷歌年度搜索运动员第一",
+    "Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?": "英伟达 12/9 前提交三季报 10-Q",
+    "Will Bitcoin dip to $45,000 in December?": "比特币 12 月跌到 4.5 万美元",
+    "Will NVIDIA resume China AI chip shipments by December 31, 2027?": "英伟达 2027 年底前恢复对华 AI 芯片出货",
+    "Next Israeli government formed by...?": "以色列新政府组成时间",
+    "US x Iran Effective Ceasefire begins by...? (2 week pause)": "美伊停火生效时间",
+    "Jensen Huang out as NVIDIA CEO again by...?": "黄仁勋再次卸任英伟达 CEO",
+    "H100 average rental price in January 2027?": "H100 租金 2027 年 1 月均价",
+    "H200 average rental price in December 2026?": "H200 租金 12 月均价",
+    "H100 average rental price in February 2027?": "H100 租金 2027 年 2 月均价",
+    "Cloudflare CEO's encryption warning: what was found?": "Cloudflare 警告的加密弱点",
+    "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?": "美联储 12 月加息 25 个基点",
+    "Another Fed rate hike in 2026?": "美联储 2026 年再次加息",
+    "Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?": "Bad Bunny 进谷歌搜索人物前五",
+    "Will The Odyssey be the #1 searched movie on Google this year?": "《奥德赛》谷歌搜索电影第一",
+    "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?": "美联储利率上限年底 4.25%",
+    "Will Dolly Parton be the #1 searched passing on Google in the US this year?": "Dolly Parton 美国谷歌搜索逝世第一",
+    "Will Euphoria be the #1 searched TV show on Google this year?": "《亢奋》谷歌搜索剧集第一"
+  },
+  "outcomes": {
+    "Above $2.70": "高于 2.70 美元",
+    "Above $2.80": "高于 2.80 美元",
+    "Above $2.90": "高于 2.90 美元",
+    "Above $3.00": "高于 3.00 美元",
+    "Above $5.75": "高于 5.75 美元",
+    "Above $6.00": "高于 6.00 美元",
+    "Above $6.25": "高于 6.25 美元",
+    "Above $6.50": "高于 6.50 美元",
+    "Above $2.40": "高于 2.40 美元",
+    "Above $2.60": "高于 2.60 美元",
+    "Elliptic-curve weakness": "椭圆曲线弱点",
+    "RSA weakness": "RSA 弱点",
+    "Implementation flaw": "实现缺陷"
+  },
+  "picked": [
+    {
+      "question": "Will Flávio Bolsonaro be the #1 searched person on Google this year?",
+      "yes": 1.0
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "yes": 0.66
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+      "yes": 0.42
+    },
+    {
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "yes": 0.57
+    },
+    {
+      "question": "Will Gadi Eisenkot be the next Israeli Minister of Interior?",
+      "yes": 0.86
+    }
+  ]
+}
