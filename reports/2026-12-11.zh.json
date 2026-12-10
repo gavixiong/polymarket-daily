@@ -1,0 +1,78 @@
+{
+  "title": "美伊停火概率几天从 69% 升到 88%",
+  "headline": "美伊两周停火 11/30 前生效的概率，比上次报道升了 19 个点，现在 88%",
+  "hero": {
+    "value": "69% → 88%",
+    "label": "美伊两周停火 11/30 前生效，比 12/07 升 19 个点"
+  },
+  "headlineQuestion": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+  "headlineTitle": "美伊两周停火何时生效",
+  "skip": [],
+  "labels": {
+    "Will Trump meet with Mohammed bin Salman in 2026?": "特朗普年内会见沙特王储",
+    "Saturn FDV above $100M one day after launch": "Saturn 上线次日估值破 1 亿美元",
+    "Will GPT Astra 6.3+ be released on December 10, 2026?": "GPT Astra 6.3 在 12/10 发布",
+    "Will November 2026 Core CPI MoM be 0.2%?": "11 月核心 CPI 月率 0.2%",
+    "Will annual inflation be 3.7% in November?": "11 月通胀率 3.7%",
+    "Will November 2026 Core CPI YoY be 2.9%?": "11 月核心 CPI 年率 2.9%",
+    "AI bubble burst in 2026?": "AI 泡沫 2026 年破裂",
+    "Will the Bank of England increase the Bank Rate by 25 bps at the February meeting?": "英国央行 2 月加息 25 个基点",
+    "US x Iran Effective Ceasefire begins by...? (2 week pause)": "美伊两周停火何时生效",
+    "Jensen Huang out as NVIDIA CEO again by...?": "黄仁勋卸任英伟达 CEO",
+    "H200 average rental price in January 2027?": "H200 一月平均租金",
+    "H200 average rental price in December 2026?": "H200 十二月平均租金",
+    "H200 average rental price in March 2027?": "H200 三月平均租金",
+    "Will the RSA-2048 challenge number be factored by...?": "RSA-2048 何时被破解",
+    "GPT Astra 6.3+ released on...?": "GPT Astra 6.3 发布日",
+    "Anthropic (ANT) FY2027 revenue guidance above __?": "Anthropic 2027 财年收入指引",
+    "Will there be no change in Fed interest rates after the December 2026 meeting?": "美联储 12 月按兵不动",
+    "Will Benjamin Netanyahu be the next leader out before 2027?": "内塔尼亚胡 2027 年前下台",
+    "Fed rate cut by December 2026 meeting?": "美联储 12 月会议前降息",
+    "Israel x Iran ceasefire continues through December 6?": "以伊停火撑到 12/6",
+    "Will Jensen Huang be the #1 searched person on Google this year?": "黄仁勋成谷歌年度搜索第一",
+    "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?": "美联储 加息-暂停-加息",
+    "Bab el-Mandeb Strait effectively closed by November 30?": "曼德海峡 11/30 前封闭",
+    "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?": "加拿大央行 12 月加息 25 个基点"
+  },
+  "outcomes": {
+    "Above $5.00": "高于 5.00 美元",
+    "Above $5.50": "高于 5.50 美元",
+    "Above $6.00": "高于 6.00 美元",
+    "Above $6.50": "高于 6.50 美元",
+    "Above $5.75": "高于 5.75 美元",
+    "Above $6.25": "高于 6.25 美元",
+    "Above $4.00": "高于 4.00 美元",
+    "Above $7.00": "高于 7.00 美元",
+    "No release by December 31": "12/31 前不发布",
+    "$110 billion": "1100 亿美元",
+    "$120 billion": "1200 亿美元",
+    "$130 billion": "1300 亿美元",
+    "$140 billion": "1400 亿美元"
+  },
+  "picked": [
+    {
+      "question": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "yes": 0.88
+    },
+    {
+      "question": "Will Benjamin Netanyahu be the next leader out before 2027?",
+      "yes": 1.0
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through December 6?",
+      "yes": 1.0
+    },
+    {
+      "question": "Will Trump meet with Mohammed bin Salman in 2026?",
+      "yes": 0.12
+    },
+    {
+      "question": "AI bubble burst in 2026?",
+      "yes": 0.63
+    },
+    {
+      "question": "Will Dario Amodei be TIME Person of the Year 2026?",
+      "yes": 1.0
+    }
+  ]
+}
