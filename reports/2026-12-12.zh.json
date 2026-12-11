@@ -1,0 +1,80 @@
+{
+ "title": "俄乌停火协议达成了，一天前市场只给 7%",
+ "headline": "俄乌年底前停火协议结算为是，一天前市场只给 7%，成交 130 万美元",
+ "hero": {
+  "value": "7% → 100%",
+  "label": "俄乌年底前达成停火协议，一天前市场只给 7%"
+ },
+ "headlineQuestion": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+ "headlineTitle": "俄乌年底前达成停火协议",
+ "skip": [],
+ "labels": {
+  "Trump declassifies new UFO files by December 15?": "特朗普 12/15 前公开 UFO 文件",
+  "Russia x Ukraine energy ceasefire agreement by December 31, 2026?": "俄乌能源停火年底前达成",
+  "Russia x Ukraine ceasefire agreement by December 31, 2026?": "俄乌年底前达成停火协议",
+  "Russia x Ukraine local ceasefire agreement by December 31, 2026?": "俄乌局部停火年底前达成",
+  "Will Sugiono be the next Vice President of Indonesia?": "Sugiono 成为印尼副总统",
+  "Will One Nation win the third-most seats in the next Victorian state election?": "One Nation 拿下维州选举第三多席位",
+  "Will GPT Astra 6.3+ be released on December 11, 2026?": "GPT Astra 6.3 以上 12/11 发布",
+  "Next Astra Model (6.3+) released by December 11, 2026?": "Astra 6.3 以上 12/11 前发布",
+  "US x Iran Effective Ceasefire begins by...? (2 week pause)": "美伊两周停火生效时间",
+  "Jensen Huang out as NVIDIA CEO again by...?": "黄仁勋卸任 NVIDIA CEO",
+  "H200 average rental price in December 2026?": "H200 12 月平均租价",
+  "H200 average rental price in January 2027?": "H200 2027 年 1 月平均租价",
+  "H200 average rental price in March 2027?": "H200 2027 年 3 月平均租价",
+  "Gadi Eisenkot out as Prime Minister of Israel by...?": "Eisenkot 卸任以色列总理",
+  "Russia x Ukraine local ceasefire agreement by...?": "俄乌局部停火达成时间",
+  "GPT Astra 6.3+ released on...?": "GPT Astra 6.3 以上发布日",
+  "Will there be at least 7500 measles cases in the U.S. in 2026?": "美国 2026 年麻疹至少 7500 例",
+  "US x Iran effective ceasefire continues through December 3, 2026?": "美伊停火持续到 12/3",
+  "Will Yair Lapid be the next Israeli Minister of Foreign Affairs?": "Lapid 出任以色列外长",
+  "Will Avigdor Lieberman be the next Israeli Minister of Defense?": "Lieberman 出任以色列国防部长",
+  "Will the next Israeli government hold fewer than 58 seats?": "下届以色列政府席位少于 58",
+  "Will Liran Avisar Ben Horin be the next Israeli Minister of Finance?": "Avisar Ben Horin 出任以色列财长",
+  "Will Yair Golan be the next Israeli Minister of National Security?": "Golan 出任以色列国安部长",
+  "Will Nscale default before 2028?": "Nscale 2028 年前违约",
+  "Will the average Ornn H200 rental price in December 2026 be above $6.25?": "H200 12 月租价高于 6.25 美元",
+  "Will there be at least 10000 measles cases in the U.S. in 2026?": "美国 2026 年麻疹至少 1 万例",
+  "Will Kai Cenat finish his Marvel movie marathon by December 11, 9:59 PM ET?": "Kai Cenat 看完漫威电影马拉松"
+ },
+ "outcomes": {
+  "Above $5.00": "高于 5.00 美元",
+  "Above $5.50": "高于 5.50 美元",
+  "Above $5.75": "高于 5.75 美元",
+  "Above $6.00": "高于 6.00 美元",
+  "Above $6.25": "高于 6.25 美元",
+  "Above $6.50": "高于 6.50 美元",
+  "Above $4.00": "高于 4.00 美元",
+  "Above $7.00": "高于 7.00 美元"
+ },
+ "picked": [
+  {
+   "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+   "yes": 1.0
+  },
+  {
+   "question": "Trump declassifies new UFO files by December 15?",
+   "yes": 1.0
+  },
+  {
+   "question": "Will Nscale default before 2028?",
+   "yes": 0.36
+  },
+  {
+   "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+   "yes": 0.46
+  },
+  {
+   "question": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+   "yes": 0.62
+  },
+  {
+   "question": "Next Astra Model (6.3+) released by December 11, 2026?",
+   "yes": 1.0
+  },
+  {
+   "question": "Will Kai Cenat finish his Marvel movie marathon by December 11, 9:59 PM ET?",
+   "yes": 0.99
+  }
+ ]
+}
