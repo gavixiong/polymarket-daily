@@ -1,0 +1,79 @@
+{
+ "title": "美伊停火撑过 12/15，市场给 93%",
+ "headline": "美伊停火持续到 12/15 的概率一天从 84% 升到 93%，成交 8.8 万美元",
+ "hero": {
+  "value": "84% → 93%",
+  "label": "美伊停火撑到 12/15，市场一天内更有信心"
+ },
+ "headlineQuestion": "US x Iran effective ceasefire continues through December 15, 2026?",
+ "headlineTitle": "美伊停火撑到 12/15",
+ "skip": [],
+ "labels": {
+  "US x Iran effective ceasefire continues through December 15, 2026?": "美伊停火撑到 12/15",
+  "US-Iran effective ceasefire continues through...?": "美伊停火持续时间",
+  "Government shutdown by December 12?": "12/12 前政府停摆",
+  "Government shutdown by...?": "政府停摆时间",
+  "Rubio's Republican nomination odds hit 25% by December 31?": "Rubio 共和党提名概率触及 25%",
+  "Rubio's Republican nomination odds hit __ by December 31?": "Rubio 共和党提名概率触及多少",
+  "Will Trump meet with Gadi Eisenkot by December 31, 2026?": "Trump 年底前会见 Eisenkot",
+  "Who will Trump meet with by December 31?": "Trump 年底前会见谁",
+  "AI lab announces Riemann Hypothesis solution in 2026?": "AI 公司年内解出黎曼猜想",
+  "Which math problems will AI labs announce solving in 2026?": "AI 公司年内宣布解出哪些数学难题",
+  "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?": "Kai Cenat 漫威直播峰值 11 万到 13 万",
+  "Will Polymarket mindshare hit 90% by December 31?": "Polymarket 声量年底前到 90%",
+  "Will the median home value in NYC be less than $445,000 on December 31?": "纽约房价中位数年底低于 44.5 万美元",
+  "Next GPT Sol (6.3+) released by December 18, 2026?": "GPT Sol 6.3 12/18 前发布",
+  "Next Claude Sonnet (5.6+) released by December 31, 2026?": "Claude Sonnet 5.6 年底前发布",
+  "Next Muse Spark (1.4+) released by December 31, 2026?": "Muse Spark 1.4 年底前发布",
+  "Will the Reserve Bank of India increase the policy repo rate by 25 bps at the February meeting?": "印度央行 2 月加息 25 个基点",
+  "Jensen Huang out as NVIDIA CEO again by...?": "黄仁勋卸任 NVIDIA CEO",
+  "H200 average rental price in December 2026?": "H200 12 月平均租价",
+  "H200 average rental price in January 2027?": "H200 2027 年 1 月平均租价",
+  "Cloudflare CEO's encryption warning: what was found?": "Cloudflare CEO 加密警告内容",
+  "Gadi Eisenkot out as Prime Minister of Israel by...?": "Eisenkot 卸任以色列总理",
+  "What will Fed Rate hit in 2027?": "2027 年美联储利率会到多少",
+  "AI labs announce 0 Millennium solutions in 2026?": "AI 年内无千禧年难题解出",
+  "Will OpenAI announce another Millennium Prize solution by December 31, 2027?": "OpenAI 2027 年底前再解千禧年难题",
+  "No AI lab announces a solution by Dec 31, 2027?": "2027 年底前无 AI 公司宣布解题",
+  "Will an AI lab announce another Millennium Prize solution by December 31, 2027?": "AI 公司 2027 年底前再解千禧年难题",
+  "Will the Republican Party win the LA-06 House seat?": "共和党拿下 LA-06 众议院席位",
+  "Will Chang Chia-chun win the next Yunlin County Magistrate election?": "张嘉郡当选云林县长"
+ },
+ "outcomes": {
+  "Above $5.50": "高于 5.50 美元",
+  "Above $5.75": "高于 5.75 美元",
+  "Above $6.00": "高于 6.00 美元",
+  "Above $6.25": "高于 6.25 美元",
+  "Above $5.00": "高于 5.00 美元",
+  "Above $6.50": "高于 6.50 美元",
+  "Elliptic-curve weakness": "椭圆曲线弱点",
+  "RSA weakness": "RSA 弱点",
+  "Post-quantum cryptography weakness": "后量子密码弱点"
+ },
+ "picked": [
+  {
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "yes": 0.93
+  },
+  {
+   "question": "Government shutdown by December 12?",
+   "yes": 0.0
+  },
+  {
+   "question": "Rubio's Republican nomination odds hit 25% by December 31?",
+   "yes": 1.0
+  },
+  {
+   "question": "Will Trump meet with Gadi Eisenkot by December 31, 2026?",
+   "yes": 0.92
+  },
+  {
+   "question": "AI lab announces Riemann Hypothesis solution in 2026?",
+   "yes": 1.0
+  },
+  {
+   "question": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
+   "yes": 0.73
+  }
+ ]
+}
