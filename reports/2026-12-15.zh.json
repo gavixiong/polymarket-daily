@@ -1,0 +1,66 @@
+{
+ "title": "伊朗关闭领空没来，市场前一天给 28%",
+ "headline": "伊朗 12/15 前全面关闭领空的概率一天从 28% 降到 1%，成交 26 万美元",
+ "hero": {
+  "value": "28% → 1%",
+  "label": "伊朗 12/15 前全面关闭领空，市场一天内基本放弃"
+ },
+ "headlineQuestion": "Iran full airspace closure by December 15, 2026?",
+ "headlineTitle": "伊朗 12/15 前全面关闭领空",
+ "skip": [],
+ "labels": {
+  "Will Trump speak to Mohammed bin Salman by December 31?": "Trump 年底前与沙特王储通话",
+  "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?": "Anthropic 估值年底前到 1.75 万亿美元",
+  "Russia x Ukraine prisoner exchange by December 15, 2026?": "俄乌 12/15 前交换战俘",
+  "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?": "俄乌 12/15 前举行外交会晤",
+  "Will Ethereum dip to $1,300 in December?": "以太坊 12 月跌到 1300 美元",
+  "Will Bitcoin dip to $45,000 in December?": "比特币 12 月跌到 4.5 万美元",
+  "Iran full airspace closure by December 15, 2026?": "伊朗 12/15 前全面关闭领空",
+  "Will Japan Q4 GDP growth (annualized) be between 0.8% and 1.6%?": "日本四季度 GDP 年化 0.8% 到 1.6%",
+  "H200 average rental price in January 2027?": "H200 1 月平均租价",
+  "H200 average rental price in December 2026?": "H200 12 月平均租价",
+  "Israel x Iran ceasefire continues through...?": "以伊停火持续时间",
+  "Which countries will recognize Israel by December 31, 2027?": "2027 年底前哪些国家承认以色列",
+  "Republican Senate seats after the 2028 election?": "2028 大选后共和党参议院席位",
+  "Which AI companies default before 2028?": "2028 年前哪些 AI 公司违约",
+  "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?": "国民党拿下台湾地方首长最多席位",
+  "Israel x Iran ceasefire continues through December 13?": "以伊停火撑到 12/13",
+  "Will Labor win the third-most seats in the next Victorian state election?": "工党拿下维州大选第三多席位",
+  "Will NVIDIA close below its pre-Jensen return closing low by December 11, 2026?": "NVIDIA 12/11 前收盘跌破低点",
+  "Will Yu Shu-chen win the next Hualien County Magistrate election?": "Yu Shu-chen 当选花莲县长"
+ },
+ "outcomes": {
+  "Above $5.00": "高于 5 美元",
+  "Above $5.50": "高于 5.5 美元",
+  "Above $6.00": "高于 6 美元",
+  "Above $6.50": "高于 6.5 美元",
+  "Above $5.75": "高于 5.75 美元",
+  "Above $6.25": "高于 6.25 美元"
+ },
+ "picked": [
+  {
+   "question": "Iran full airspace closure by December 15, 2026?",
+   "yes": 0.01
+  },
+  {
+   "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+   "yes": 0.48
+  },
+  {
+   "question": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+   "yes": 0.93
+  },
+  {
+   "question": "Will Ethereum dip to $1,300 in December?",
+   "yes": 0.72
+  },
+  {
+   "question": "AI bubble burst in 2026?",
+   "yes": 0.71
+  },
+  {
+   "question": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
+   "yes": 1.0
+  }
+ ]
+}
