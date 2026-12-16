@@ -1,0 +1,75 @@
+{
+ "title": "H200 租价预期降温，一天跌到 48%",
+ "headline": "H200 芯片 2027 年 1 月均价高于 5.5 美元，概率一天从 57% 降到 48%，成交 10.1 万美元",
+ "hero": {
+  "value": "57% → 48%",
+  "label": "H200 芯片 1 月均价高于 5.5 美元"
+ },
+ "headlineQuestion": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+ "headlineTitle": "H200 1 月均价高于 5.5 美元",
+ "skip": [],
+ "labels": {
+  "Will GPT Astra 6.3+ debut in the top 10 of the Text Arena leaderboard by June 30, 2027?": "GPT Astra 6.3+ 竞技场进前十",
+  "Will 4 Jensen Huang affairs be reported by December 31?": "年底前爆出 4 桩黄仁勋绯闻",
+  "Will Ink launch a token by September 30, 2027?": "Ink 2027/9/30 前发币",
+  "Will the average Ornn H100 rental price in December 2026 be above $2.80?": "H100 12 月均价高于 2.8 美元",
+  "Will the UK’s 2026 inflation be between 3.0% and 3.4%?": "英国 2026 年通胀 3.0% 到 3.4%",
+  "Will the average Ornn H200 rental price in December 2026 be above $5.75?": "H200 12 月均价高于 5.75 美元",
+  "Will OpenAI be the best AI lab on January 15, 2027?": "OpenAI 1/15 是最强 AI 实验室",
+  "Will the median home value in Miami be at least $870,000 on December 31?": "迈阿密年底房价中位数 87 万美元",
+  "Which AI companies default before 2028?": "2028 年前哪些 AI 公司违约",
+  "H200 average rental price in January 2027?": "H200 1 月平均租价",
+  "H200 average rental price in December 2026?": "H200 12 月平均租价",
+  "Israel x Iran ceasefire continues through...?": "以伊停火持续时间",
+  "Luigi Mangione federal prison sentence?": "Luigi Mangione 联邦刑期",
+  "AI bubble burst in 2026?": "AI 泡沫 2026 年内破裂",
+  "US x Iran Effective Ceasefire by November 30?": "美伊 11/30 前停火生效",
+  "US announces end of Iranian blockade by December 15, 2026?": "美国 12/15 前宣布结束封锁伊朗",
+  "Will SHEIN have the highest IPO Market Cap 2026?": "SHEIN 拿下 2026 最高 IPO 市值",
+  "Spain General Election: PP + Vox get 50%+ of Vote?": "西班牙大选 PP 加 Vox 过半",
+  "Will PSOE win the most seats in Santa Cruz de Tenerife in the 2026 Spanish general election?": "PSOE 拿下特内里费最多席位",
+  "Another NVIDIA board member announced resignation or removal by December 15, 2026?": "英伟达董事 12/15 前再有人离任",
+  "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?": "智利央行 12 月按兵不动",
+  "Will the average Ornn H200 rental price in January 2027 be above $5.50?": "H200 1 月均价高于 5.5 美元"
+ },
+ "outcomes": {
+  "Above $4.50": "高于 4.5 美元",
+  "Above $5.00": "高于 5 美元",
+  "Above $5.50": "高于 5.5 美元",
+  "Above $6.00": "高于 6 美元",
+  "Above $5.25": "高于 5.25 美元",
+  "Above $5.75": "高于 5.75 美元",
+  "25-40 years": "25 到 40 年",
+  "40-55 years": "40 到 55 年"
+ },
+ "picked": [
+  {
+   "question": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
+   "yes": 0.48
+  },
+  {
+   "question": "Will the average Ornn H200 rental price in December 2026 be above $5.75?",
+   "yes": 0.42
+  },
+  {
+   "question": "US x Iran Effective Ceasefire by November 30?",
+   "yes": 1.0
+  },
+  {
+   "question": "US announces end of Iranian blockade by December 15, 2026?",
+   "yes": 0.0
+  },
+  {
+   "question": "Howard Lutnick out as Secretary of Commerce by February 28, 2027?",
+   "yes": 0.56
+  },
+  {
+   "question": "Will the UK’s 2026 inflation be between 3.0% and 3.4%?",
+   "yes": 0.58
+  },
+  {
+   "question": "Will \"Avengers: Doomsday\" score at least 56 on the Rotten Tomatoes Tomatometer?",
+   "yes": 0.01
+  }
+ ]
+}
